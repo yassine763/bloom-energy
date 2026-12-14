@@ -1,0 +1,6 @@
+{
+  "name": "Bloom Energy",
+  "description": "Green Future Today — Powering a Sustainable Tomorrow with clean solar, wind, and energy storage solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
